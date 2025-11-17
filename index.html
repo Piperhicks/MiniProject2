@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course Explorer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Course Explorer</h1>
+        </header>
+
+        <section class="load-section">
+            <h2>Load Courses (JSON)</h2>
+            <input type="file" id="file-input" accept=".json">
+            <div id="error-message" class="error"></div>
+        </section>
+
+        <section class="controls">
+            <h2>Sort and Filter</h2>
+            <div class="filter-bar">
+                <label for="filter-dept">Department:</label>
+                <select id="filter-dept">
+                    <option value="All">All</option>
+                </select>
+
+                <label for="filter-level">Level:</label>
+                <select id="filter-level">
+                    <option value="All">All</option>
+                </select>
+
+                <label for="filter-credits">Credits:</label>
+                <select id="filter-credits">
+                    <option value="All">All</option>
+                </select>
+
+                <label for="filter-instructor">Instructor:</label>
+                <select id="filter-instructor">
+                    <option value="All">All</option>
+                </select>
+
+                <label for="sort-by">Sort By:</label>
+                <select id="sort-by">
+                    <option value="none">None</option>
+                    <option value="id-az">ID (A-Z)</option>
+                    <option value="id-za">ID (Z-A)</option>
+                    <option value="title-az">Title (A-Z)</option>
+                    <option value="title-za">Title (Z-A)</option>
+                    <option value="sem-early">Semester (Earliest first)</option>
+                    <option value="sem-late">Semester (Latest first)</option>
+                </select>
+            </div>
+        </section>
+
+        <main class="main-content">
+            <div id="course-list" class="course-list-pane">
+                </div>
+            <div id="course-details" class="course-detail-pane">
+                <p>Please load a JSON file to see course data.</p>
+            </div>
+        </main>
+    </div>
+</body>
+</html>
